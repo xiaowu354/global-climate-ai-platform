@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite_local_server.pid
+.offline-build/
+.chrome-cdp-profile/
+docx_rendered/
+*.zip
+客户本地可打开_全部资料打包/
+全部资料打包/
+web-deploy-source/
+source_carbon_tool_doc.docx
+build_climate_tool_doc.py
+全球气候演变AI气候预测三维平台工具开发说明文档.docx
